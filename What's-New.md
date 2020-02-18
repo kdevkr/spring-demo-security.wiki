@@ -1,4 +1,20 @@
-What's New
+## 스프링 시큐리티 3.2
+- 자바 코드 구성 지원
+- 크로스 사이트 요청 위조 (CSRF) 방지 지원
+- 보안 HTTP 응답 헤더
+- @AuthenticationPrincipal 추가
+- 동시성 지원
+- 서블릿 3.1+ 통합
+- 표준 JDK8 리플렉션 지원
+- 어노테이션 기반의 변경 지원
+- 인터페이스 파라미터 이름 변경
+- Spring Data의 @Param 태그와 통합
+- RequestMater 구현체 추가
+  - MediaTypeRqeustMather
+  - OrRequestMatcher
+  - AndRequestMatcher
+  - NegatedRequestMatcher
+- DebugFiler가 요청 헤더를 출력
 
 ## 스프링 시큐리티 4.0
 - 웹 소켓 지원
