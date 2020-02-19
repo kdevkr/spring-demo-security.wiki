@@ -7,3 +7,19 @@ public interface PasswordEncoder {
     boolean matches(String rawPassword, String encodedPassword);
 }
 ```
+
+### BCryptPasswordEncoder 
+```java
+// Create an encoder with strength 16
+BCryptPasswordEncoder encoder = new BCryptPasswordEncoder(16);
+String result = encoder.encode("myPassword");
+assertTrue(encoder.matches("myPassword", result));
+```
+
+### Pbkdf2PasswordEncoder 
+```java
+// Create an encoder with all the defaults
+Pbkdf2PasswordEncoder encoder = new Pbkdf2PasswordEncoder();
+String result = encoder.encode("myPassword");
+assertTrue(encoder.matches("myPassword", result));
+```
