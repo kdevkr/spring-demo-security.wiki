@@ -1,3 +1,14 @@
+## Default Headers
+```sh
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Content-Type-Options: nosniff
+Strict-Transport-Security: max-age=31536000 ; includeSubDomains
+X-Frame-Options: DENY
+X-XSS-Protection: 1; mode=block
+```
+
 ## X-XSS-Protection
 스프링 시큐리티는 기본적으로 X-XSS-Protection 헤더를 설정하여 브라우저에게 XSS 공격에 대해 차단하라고 지시를 내립니다.
 단, XSS 공격에 대한 차단은 브라우저에게 위임하므로 별도의 애플리케이션 XSS 필터를 적용하는 것을 추천합니다.
