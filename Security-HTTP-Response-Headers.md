@@ -3,3 +3,11 @@
 단, XSS 공격에 대한 차단은 브라우저에게 위임하므로 별도의 애플리케이션 XSS 필터를 적용하는 것을 추천합니다.
 
 > https://developer.mozilla.org/ko/docs/Web/HTTP/Headers/X-XSS-Protection
+
+## Referrer Policy
+스프링 시큐리티는 리퍼러 정책 헤더를 기본적으로 추가하지 않습니다. 이것은 HttpSecurity를 이용하여 활성화 할 수 있습니다.
+```java
+http.headers(headers ->
+   headers.referrerPolicy(referrerPolicy ->
+       referrerPolicy.policy(ReferrerPolicyHeaderWriter.ReferrerPolicy.SAME_ORIGIN)));
+```
