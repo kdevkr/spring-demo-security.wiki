@@ -1,4 +1,6 @@
+## SpringSecurityFilterChain
 
+![](https://docs.spring.io/spring-security/site/docs/current/reference/html5/images/servlet/architecture/securityfilterchain.png)
 
 ```sh
 Security filter chain: [
