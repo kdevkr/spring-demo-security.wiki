@@ -9,7 +9,7 @@
  - 필터 체이닝 과정 이해
  - 
 
-### [Method Security Expression](Method-Security-Expression)
+### [Method Security Expression](3.-Method-Security-Expression)
 
 이 섹션은 메소드 보안 표현식에 대하여 설명합니다. 
  - 메소드 보안 설정 활성화
