@@ -7,7 +7,6 @@
 이 섹션은 스프링 시큐리티 필터 체인에 대하여 설명합니다.
  - 스프링 시큐리티 필터 체이닝 순서
  - 필터 체이닝 과정 이해
- - 
 
 ### [Method Security Expression](3.-Method-Security-Expression)
 
