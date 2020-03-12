@@ -1,4 +1,4 @@
-## 스프링 시큐리티 가이드
+## 스프링 시큐리티 바로알기
 
 ### [Security Architecture](1.-Security-Architecture)
 스프링 시큐리티를 이해하기 위한 보안 아키텍처에 대해서 설명합니다.
