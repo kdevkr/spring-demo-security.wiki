@@ -1,5 +1,7 @@
 ## 스프링 시큐리티 가이드
 
+### [Security Architecture](../1.Security_Architecture)
+
 ### [FilterChain](FilterChain)
 
 이 섹션은 스프링 시큐리티 필터 체인에 대하여 설명합니다.
