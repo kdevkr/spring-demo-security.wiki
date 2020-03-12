@@ -1,6 +1,6 @@
 ## 스프링 시큐리티 가이드
 
-### [Security Architecture](../1.Security_Architecture)
+### [Security Architecture](../1-Security-Architecture)
 
 ### [FilterChain](FilterChain)
 
