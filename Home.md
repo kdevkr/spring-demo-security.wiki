@@ -2,6 +2,8 @@
 
 ### [Security Architecture](1.-Security-Architecture)
 스프링 시큐리티를 이해하기 위한 보안 아키텍처에 대해서 설명합니다.
+ - 인증에 대한 이해
+ - 권한 부여에 대한 이해
 
 ### [FilterChain](2.-FilterChain)
 
